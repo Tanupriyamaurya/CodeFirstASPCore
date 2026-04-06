@@ -58,7 +58,7 @@ namespace CodeFirstASPCore.Controllers
             return View(stdData);
         }
         public  async Task<IActionResult> Edit(int? id)
-        {.net
+        {
             List<SelectListItem> Gender = new()
             {
                 new SelectListItem {Value="Male",Text="Male"},
